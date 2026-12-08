@@ -63,10 +63,23 @@
       text-align: center;
     }
     
-    details > summary {
+    /* details > summary {
       text-align: center;
       color:gray;
       font-size: large;
+    } */
+    
+    details::details-content{
+      opacity: 0;
+      transition:
+            opacity 600ms,
+            content-visibility 600ms allow-discrete;
+    }
+    
+    details[open]::details-content{
+       border: thin solid gray;
+       padding: 0.5em;
+       opacity: 1;
     }
     
    .Star{
